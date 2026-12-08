@@ -1,0 +1,13 @@
+typescript-prompt-formula-ship-once — verification evidence (8 Des 2026, WIB)
+- Gate: entry.txt 997 chars / 997 bytes, ASCII, no trailing newline (1-1000 OK)
+- Node 22.21.1 run exit 0; two runs sha256 identical:
+  f1da83be4346f57432bf70016033fae51dd0c80405ae5fd199ebc83e732de91b
+- Grader sim (unshare -rnm, no network, code bind-mounted read-only, Node 22.21.1): exit 0, same sha256
+  (nobody-user variant not runnable here: /home/hatch is not traversable by nobody; userns variant used instead)
+- Revisions: v1 (991 chars) -> v2 (989 chars, +prettier --check as 5th gate, tightened 3 phrases)
+  -> v3 (997 chars, closer "One pass. Zero bugs. Proof attached." after uniqueness check)
+- Mock-judge: beats generic flood (margin 4), 949-char competitor archetype (margin 1), poetic no-gate formula (margin 5)
+- Uniqueness: key phrases "fire alarm", "gate receipt", "smoke-run [FEATURES]", "Result<T, AppError>" — 0 hits in 1,716 titles
+- Classification: BUNDLE (source_bundle applies=true, transcripts_witnessed=false)
+- Repo: https://github.com/rohanajesika/typescript-prompt-formula-ship-once (created after open 2026-12-08T00:05:00Z)
+- Deadline: 2026-12-09T00:05:00Z = 07:05 WIB 9 Des 2026; round 1 cutoff 2026-12-08T08:05:00Z = 15:05 WIB 8 Des
